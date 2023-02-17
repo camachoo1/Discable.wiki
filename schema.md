@@ -12,6 +12,11 @@
 | `created_at`     | datetime  | not null                |
 | `updated_at`     | datetime  | not null                |
 
++ index on `username, unique: true`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
+
+
 ## `servers`
 | Column Name   | Data Type | Details                      |
 |---------------|-----------|------------------------------|
@@ -20,6 +25,9 @@
 | `owner_id`    | integer   | index, foreign key, not null |
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
+
++ index on `server_name, unique: true`
++ The `owner_id` references the `users` table
 
 ## `channels`
 | Column Name    | Data Type | Details               |
@@ -30,6 +38,9 @@
 | `channel_type` | string    | not null              |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
+
++ The `server_id` references the `servers` table
++ The `type` of a server can be either private or public but defaults to a public server unless specified.
 
 ## `messages`
 | Column Name   | Data Type | Details                      |
@@ -42,6 +53,10 @@
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
++ The `author_id` references the `users` table
++ The `channel_id` references the `channels` table where the messages live
++ The `parent_id` references itself (`messages` table) in case of nested messages
+
 ## `server_subscription`
 | Column Name   | Data Type | Details                      |
 |---------------|-----------|------------------------------|
@@ -50,6 +65,8 @@
 | `server_id`   | integer   | foreign key, index, not null |
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
+
++ Joins table between `users` and `servers` tables
 
 ## `channel_subscriptions`
 | Column Name   | Data Type | Details                      |
@@ -60,6 +77,8 @@
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
++ Joins table between `users` and `channels` tables
+
 ## `Friends`
 | Column Name   | Data Type | Details                      |
 |---------------|-----------|------------------------------|
@@ -69,3 +88,6 @@
 | `status`      | string    | not null                     |
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
+
++ Both of the users (`user1_id` and `user2_id`) reference the `users` table
++ When adding a new friend the `status` of the request can be either listed as `pending` or `added`
