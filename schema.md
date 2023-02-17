@@ -79,7 +79,7 @@
 
 + Joins table between `users` and `channels` tables
 
-## `Friends`
+## `friends`
 | Column Name   | Data Type | Details                      |
 |---------------|-----------|------------------------------|
 | `id`          | integer   | primary key, not null        |
