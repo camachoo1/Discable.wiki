@@ -4,7 +4,7 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 
 ### 1. Hosting (02/20/2023)
 
-### 2. Users (02/24/2023, 2 days)
+### 2. New account creation, login, and guest/demo login (02/24/2023, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (viewing servers, channels, or messages)
