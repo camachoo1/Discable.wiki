@@ -1,6 +1,6 @@
 #  Feature List
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Discable, is a Discord clone that allows users to create a space to find belonging through invite only servers. This makes it easy to genuinely communicate with friends, going beyond casual talking. Friends were staying in touch with their various communities. Discord was making it easy to participate in conversation, hopping around text, voice and video to talk.
 
 ### 1. Hosting (02/20/2023)
 
