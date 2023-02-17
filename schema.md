@@ -22,7 +22,7 @@
 |---------------|-----------|------------------------------|
 | `id`          | integer   | primary key, not null        |
 | `server_name` | string    | index, unique, not null      |
-| `owner_id`    | integer   | index, foreign key, not null |
+| `owner_id`    | bigint    | index, foreign key, not null |
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
@@ -34,7 +34,7 @@
 |----------------|-----------|-----------------------|
 | `id`           | integer   | primary key, not null |
 | `channel_name` | string    | not null              |
-| `server_id`    | integer   | foreign key, index    |
+| `server_id`    | bigint    | foreign key, index    |
 | `channel_type` | string    | not null              |
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
@@ -46,10 +46,10 @@
 | Column Name   | Data Type | Details                      |
 |---------------|-----------|------------------------------|
 | `id`          | integer   | primary key, not null        |
-| `author_id`   | integer   | foreign key, index, not null |
-| `channel_id`  | integer   | foreign key, index, not null |
-| `body`        | string    | not null                     |
-| `parent_id`   | integer   | foreign key, index           |
+| `author_id`   | bigint    | foreign key, index, not null |
+| `channel_id`  | bigint    | foreign key, index, not null |
+| `body`        | text      | not null                     |
+| `parent_id`   | bigint    | foreign key, index           |
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
@@ -61,8 +61,8 @@
 | Column Name   | Data Type | Details                      |
 |---------------|-----------|------------------------------|
 | `id`          | integer   | primary key, not null        |
-| `user_id`     | integer   | foreign key, index, not null |
-| `server_id`   | integer   | foreign key, index, not null |
+| `user_id`     | bigint    | foreign key, index, not null |
+| `server_id`   | bigint    | foreign key, index, not null |
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
@@ -72,8 +72,8 @@
 | Column Name   | Data Type | Details                      |
 |---------------|-----------|------------------------------|
 | `id`          | integer   | primary key, not null        |
-| `user_id`     | integer   | foreign key, index, not null |
-| `channel_id`  | integer   | foreign key, index, not null |
+| `user_id`     | bigint    | foreign key, index, not null |
+| `channel_id`  | bigint    | foreign key, index, not null |
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
 
@@ -83,8 +83,8 @@
 | Column Name   | Data Type | Details                      |
 |---------------|-----------|------------------------------|
 | `id`          | integer   | primary key, not null        |
-| `user1_id`    | integer   | foreign key, index, not null |
-| `user2_id`    | integer   | foreign key, index, not null |
+| `user1_id`    | bigint    | foreign key, index, not null |
+| `user2_id`    | bigint    | foreign key, index, not null |
 | `status`      | string    | not null                     |
 | `created_at`  | datetime  | not null                     |
 | `updated_at`  | datetime  | not null                     |
