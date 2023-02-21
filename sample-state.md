@@ -34,25 +34,25 @@
         1: {
            id: 1, 
            name: "general",
-           serverId: 1,
+           serverId: 11,
         },
 
         2: {
            id: 2,
            name: "november-cohort"
-           serverId: 1,
+           serverId: 11,
         },
 
         5: {
            id: 5,
            name: "general"
-           serverId: 2,
+           serverId: 25,
         },
 
         7: {
            id: 7,
            name: "random"
-           serverId: 2,
+           serverId: 25,
         }
     },
 
