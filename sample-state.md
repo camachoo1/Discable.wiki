@@ -31,55 +31,55 @@
     },
 
     channels: {
-        1: {
-           id: 1, 
-           name: "general",
-           serverId: 11,
-        },
+      1: {
+        id: 1, 
+        name: "general",
+        serverId: 11,
+      },
 
-        2: {
-           id: 2,
-           name: "november-cohort"
-           serverId: 11,
-        },
+      2: {
+        id: 2,
+        name: "november-cohort"
+        serverId: 11,
+      },
 
-        5: {
-           id: 5,
-           name: "general"
-           serverId: 25,
-        },
+      5: {
+        id: 5,
+        name: "general"
+        serverId: 25,
+      },
 
-        7: {
-           id: 7,
-           name: "random"
-           serverId: 25,
-        }
+      7: {
+        id: 7
+        name: "random"
+        serverId: 25,
+      }
     },
 
-    friends: {
-       1: {
-          id: 1,
-          user1_id: 1,
-          user2_id: 2,
-          status: "friends"
-       }
+   friends: {
+      1: {
+        id: 1,
+        user1_id: 1,
+        user2_id: 2,
+        status: "friends"
+     }
     },
 
     messages: {
       1: {
-          id: 1,
-          author_id: 1,
-          channel_id: 2,
-          body: "best cohort"
-          parent_id: null
+        id: 1,
+        author_id: 1,
+        channel_id: 2,
+        body: "best cohort"
+        parent_id: null
       },
 
       2: {
-          id: 2,
-          author_id: 2,
-          channel_id: 2,
-          body: "definitely agree",
-          parent_id: 1
+        id: 2,
+        author_id: 2,
+        channel_id: 2,
+        body: "definitely agree",
+        parent_id: 1
       },
     }
   },
