@@ -57,7 +57,7 @@
 + The `channel_id` references the `channels` table where the messages live
 + The `parent_id` references itself (`messages` table) in case of nested messages
 
-## `server_subscription`
+## `server_subscriptions`
 | Column Name   | Data Type | Details                      |
 |---------------|-----------|------------------------------|
 | `id`          | integer   | primary key, not null        |
